@@ -4,6 +4,8 @@ Pencatat durasi browsing, pemblokir distraksi, dan review fokus opsional berbasi
 
 Versi repo dan ekstensi: **1.4.0**. Lihat [changelog](CHANGELOG.md) dan [paket ekstensi](public/downloads/fokus-kerja-v1.4.0.zip).
 
+[![Beranda Fokus Kerja dengan simulasi kuota harian untuk YouTube dan X](public/store/promo-marquee-1400x560.png)](https://focus-tracker-one-wheat.vercel.app)
+
 ## Status rilis
 
 Kode Claude Focus Review dan paket ekstensi tersedia di repo. Ini **bukan bukti** bahwa migrasi, konfigurasi Claude, deployment, atau publikasi Chrome Web Store sudah selesai. Sebelum mengaktifkan fitur di environment tujuan, ikuti [production release gate](#production-release-gate) dan [checklist toko](store/chrome-web-store.md#review-checklist).
